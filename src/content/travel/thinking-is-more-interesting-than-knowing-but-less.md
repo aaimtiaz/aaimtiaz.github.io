@@ -24,7 +24,7 @@ gallery:
 excerpt: "\"Thinking is more interesting than knowing but less interesting than looking.\" — a trip to Saint Martin's Island."
 tags:
   - travel
-draft: false
+draft: true
 source: facebook
 ---
 
