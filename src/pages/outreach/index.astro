@@ -1,4 +1,5 @@
 ---
+import { Image } from 'astro:assets';
 import Base from '../../layouts/Base.astro';
 import Sections from '../../components/Sections.astro';
 import { getEntry } from 'astro:content';
@@ -26,10 +27,30 @@ const layout = page!.data.layout ?? [];
               {e.data.role && <span>{e.data.role}</span>}
               {e.data.org && <span>{e.data.org}</span>}
               <time datetime={(e.data.eventDate ?? e.data.date).toISOString()}>
-                {(e.data.eventDate ?? e.data.date).getFullYear()}
+                {e.data.dateNote ?? (e.data.eventDate ?? e.data.date).getFullYear()}
               </time>
             </p>
             <div class="prose"><Content /></div>
+            {e.data.cover && (
+              <figure class="outreach__cover">
+                <Image src={e.data.cover} alt={e.data.coverAlt || e.data.title} width={960} height={600} loading="lazy" />
+                {e.data.coverCaption && <figcaption>{e.data.coverCaption}</figcaption>}
+              </figure>
+            )}
+            {e.data.gallery.length > 0 && (
+              <div class="outreach__gallery">
+                {e.data.gallery.map((g) => (
+                  <figure class="outreach__photo">
+                    <Image src={g.src} alt={g.alt || e.data.title} width={640} height={426} loading="lazy" />
+                    {(g.caption || g.credit) && (
+                      <figcaption>
+                        {g.caption}{g.caption && g.credit ? ' · ' : ''}{g.credit}
+                      </figcaption>
+                    )}
+                  </figure>
+                ))}
+              </div>
+            )}
           </li>
         ))}
       </ol>
@@ -45,4 +66,25 @@ const layout = page!.data.layout ?? [];
   .timeline li { padding-inline-start: var(--space-5); border-inline-start: 3px solid var(--border); }
   .timeline h2 { font-size: var(--step-1); }
   .timeline .meta { margin-block: var(--space-2) var(--space-3); }
+  .outreach__cover { margin-block-start: var(--space-5); max-width: 56rem; }
+  .outreach__cover :global(img) {
+    width: 100%; aspect-ratio: 16 / 10; object-fit: cover; border-radius: var(--radius-lg);
+  }
+  .outreach__cover figcaption {
+    font-size: var(--step--1); color: var(--text-muted); margin-block-start: var(--space-2);
+  }
+  .outreach__gallery {
+    display: grid; gap: var(--space-4); grid-template-columns: repeat(2, minmax(0, 1fr));
+    margin-block-start: var(--space-4); max-width: 56rem;
+  }
+  @media (max-width: 36rem) {
+    .outreach__gallery { grid-template-columns: minmax(0, 1fr); }
+  }
+  .outreach__photo { margin: 0; }
+  .outreach__photo :global(img) {
+    width: 100%; aspect-ratio: 3 / 2; object-fit: cover; border-radius: var(--radius-md);
+  }
+  .outreach__photo figcaption {
+    font-size: var(--step--1); color: var(--text-muted); margin-block-start: var(--space-2);
+  }
 </style>
