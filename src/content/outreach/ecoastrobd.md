@@ -1,7 +1,7 @@
 ---
 title: EcoAstroBD — affordable astronomy kits for Bangladeshi schools
 date: 2025-12-01
-dateNote: December 2025 – present
+dateNote: December 2025 – December 2026
 org: EcoAstroBD, funded by the IAU Office of Astronomy for Development
 role: Project Facilitator and Consultant
 eventDate: 2025-12-01
