@@ -37,12 +37,10 @@ source: original
 
 [Copernicus Astronomical Memorial of SUST (CAM-SUST)](https://cam-sust.org/) is a voluntary student astronomy organisation at Shahjalal University of Science and Technology, founded in 2012 under the motto *"Pursuing the infinity"* to learn astronomy and make it accessible to university, school and college students across Bangladesh. I served on two consecutive Executive Committees — as **Study Circle Secretary** (8th EC, August 2019 – March 2021) and then **President** (9th EC, March 2021 – July 2022) — and have stayed involved as a consultant, workshop instructor and organising-committee member since handing over.
 
-### Constitutional roles and responsibilities
+### Roles and responsibilities
 
-Under the [CAM-SUST Constitution](https://cam-sust.org/constitution/):
-
-- **President (Chapter 6; Chapters 3, 8 & 14):** Served as head of all CAM-SUST activities and official representative of the Executive Committee. Oversaw every sector of the society, provided direction, and held executive members accountable for their work. Chaired general and Executive Committee meetings (casting the deciding vote on tied motions and taking time-critical decisions subject to committee review), supervised society funds with the Treasurer, approved new general memberships with the Organising Secretary, and led preparation of the annual report covering the committee's activities, property and departmental accounts.
-- **Study Circle Secretary (Chapter 11):** Directed the Study Circle sector to advance CAM-SUST's core goal of practising and spreading astronomy, taking operational decisions for the sector while remaining accountable to the Executive Committee. Organised and moderated regular peer-led study circles where student presenters introduced astronomy topics and guided open Q&A.
+- **President (9th EC, March 2021 – July 2022):** Led all CAM-SUST activities and represented the Executive Committee. Oversaw every wing of the society, set direction, chaired general and Executive Committee meetings, supervised society funds with the Treasurer, oversaw new memberships with the Organising Secretary, and led preparation of the annual report covering activities, assets and accounts.
+- **Study Circle Secretary (8th EC, August 2019 – March 2021):** Directed the Study Circle wing to advance CAM-SUST's core mission of learning and spreading astronomy, planning and moderating regular peer-led sessions where student presenters introduced astronomy topics and guided open Q&A.
 
 ### Activities and outreach
 
