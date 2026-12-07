@@ -5,7 +5,9 @@ import Sections from '../../components/Sections.astro';
 import { getEntry } from 'astro:content';
 import { getPublished } from '../../lib/content';
 import { render } from 'astro:content';
-const all = (await getPublished('outreach')).sort((a, b) => b.data.date.valueOf() - a.data.date.valueOf());
+const all = (await getPublished('outreach')).sort(
+  (a, b) => (a.data.order ?? 99) - (b.data.order ?? 99) || b.data.date.valueOf() - a.data.date.valueOf(),
+);
 const rendered = await Promise.all(all.map(async (e) => ({ e, ...(await render(e)) })));
 
 const page = await getEntry('pages', 'outreach');

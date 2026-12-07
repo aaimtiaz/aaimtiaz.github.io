@@ -133,6 +133,7 @@ const outreach = defineCollection({
       org: z.string().optional(),
       role: z.string().optional(),
       eventDate: z.coerce.date().optional(),
+      order: z.number().default(99),
       gallery: z
         .array(
           z.object({

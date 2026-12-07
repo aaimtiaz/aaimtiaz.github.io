@@ -5,6 +5,7 @@ dateNote: January 2025
 org: Reaz Public School, Narayanganj
 role: Organiser
 eventDate: 2025-01-27
+order: 3
 lang: en
 cover: ./images/reaz-stargazing-night.webp
 coverAlt: "Photograph from reaz stargazing night"

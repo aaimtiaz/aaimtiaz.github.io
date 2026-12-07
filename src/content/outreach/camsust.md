@@ -5,27 +5,24 @@ dateNote: August 2019 – July 2022
 org: Copernicus Astronomical Memorial of SUST
 role: President (9th EC); Study Circle Secretary (8th EC)
 eventDate: 2021-03-06
+order: 1
 lang: en
 cover: ./images/camsust.webp
-coverAlt: "Ahmad Al-Imtiaz leading a CAM-SUST Study Circle session with a whiteboard on campus"
-coverCaption: "Leading a CAM-SUST Study Circle session on campus · CAM-SUST"
+coverAlt: "Ahmad Al-Imtiaz teaching astronomical image reduction during CAM-SUST’s AstroCode Intensive"
+coverCaption: "Teaching astronomical image reduction at CAM-SUST’s AstroCode Intensive"
 gallery:
   - src: ./images/camsust-2.webp
-    alt: "Ahmad Al-Imtiaz presenting on the Big Bang on stage during COSMANIA"
-    caption: "Presenting on the Big Bang at COSMANIA, CAM-SUST’s school and college outreach programme"
-    credit: "CAM-SUST"
+    alt: "CAM-SUST 9th Executive Committee handover group photograph"
+    caption: "With the CAM-SUST team at the 9th Executive Committee handover"
   - src: ./images/camsust-3.webp
-    alt: "Ahmad Al-Imtiaz moderating a CAM-SUST Journal Club discussion on campus"
-    caption: "Moderating a CAM-SUST Journal Club discussion"
-    credit: "CAM-SUST"
+    alt: "Ahmad Al-Imtiaz receiving an appreciation crest at CAM-SUST’s AstroCode Intensive"
+    caption: "Receiving an appreciation crest at CAM-SUST’s AstroCode Intensive"
   - src: ./images/camsust-4.webp
-    alt: "Ahmad Al-Imtiaz and fellow CAM-SUST organisers holding SUST Astro Carnival posters"
-    caption: "Promoting the SUST Astro Carnival with the organising team"
-    credit: "CAM-SUST"
+    alt: "CAM-SUST organisers seated under the society banner"
+    caption: "With fellow CAM-SUST organisers under the society banner"
   - src: ./images/camsust-5.webp
-    alt: "CAM-SUST organising team on stage at the SUST Astro Carnival"
-    caption: "The organising team on stage at SUST Astro Carnival"
-    credit: "CAM-SUST"
+    alt: "Ahmad Al-Imtiaz with CAM-SUST members after the committee handover"
+    caption: "With CAM-SUST members on handover night"
 excerpt: Three years in executive leadership at CAM-SUST — Study Circle Secretary, President, school outreach across Bangladesh, Astro Carnival, and continuing mentorship.
 tags:
   - outreach

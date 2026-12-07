@@ -5,7 +5,11 @@ dateNote: December 2025 – December 2026
 org: EcoAstroBD, funded by the IAU Office of Astronomy for Development
 role: Project Facilitator and Consultant
 eventDate: 2025-12-01
+order: 2
 lang: en
+cover: ./images/ecoastrobd.jpg
+coverAlt: "Students and facilitators at the EcoAstroBD Interactive Astronomy Workshop"
+coverCaption: "EcoAstroBD Interactive Astronomy Workshop · IAU-OAD"
 excerpt: Tackling STEM inequality with low-cost, eco-friendly astronomy kits, launched across three districts.
 tags:
   - outreach
